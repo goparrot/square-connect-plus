@@ -8,6 +8,9 @@ workflows:
         - 'actions/setup-node@v2.5.2'
         - 'coverallsapp/github-action@master'
         - 'wagoid/commitlint-github-action@v2.2.5'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.8.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v2.8.0':
         ref: 'v2.8.0'
@@ -24,6 +27,11 @@ dependencies:
         commit: 'sha1-09b709cf6a16e30b0808ba050c7a6e8a5ef13f8d'
         owner_id: 16691566
         repo_id: 200696780
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'wagoid/commitlint-github-action@v2.2.5':
         ref: 'v2.2.5'
         commit: 'sha1-4b1bcb1c72f99fbd6aa6b34cc3fb59200f01f993'
