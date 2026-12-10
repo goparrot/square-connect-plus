@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-node@v2.5.2'
-        - 'coverallsapp/github-action@master'
+        - 'coverallsapp/github-action@v1.2.5'
         - 'wagoid/commitlint-github-action@v2.2.5'
     '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v2.8.0'
@@ -22,8 +22,8 @@ dependencies:
         commit: 'sha1-7c12f8017d5436eb855f1ed4399f037a36fbd9e8'
         owner_id: 44036562
         repo_id: 189476904
-    'coverallsapp/github-action@master':
-        ref: 'master'
+    'coverallsapp/github-action@v1.2.5':
+        ref: 'v1.2.5'
         commit: 'sha1-09b709cf6a16e30b0808ba050c7a6e8a5ef13f8d'
         owner_id: 16691566
         repo_id: 200696780

@@ -62,7 +62,7 @@ jobs:
           SQUARE_ACCESS_TOKEN: ${{ secrets.SQUARE_ACCESS_TOKEN }}
 
       - name: Run Coveralls
-        uses: coverallsapp/github-action@master
+        uses: coverallsapp/github-action@v1.2.5
         if: startsWith(matrix.node-version, '14.')
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
