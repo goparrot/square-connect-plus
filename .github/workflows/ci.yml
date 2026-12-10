@@ -11,12 +11,12 @@ jobs:
 
     steps:
       - name: Clone repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v2.8.0
         with:
           fetch-depth: 0
 
       - name: Lints Pull Request commits
-        uses: wagoid/commitlint-github-action@v2
+        uses: wagoid/commitlint-github-action@v2.2.5
 
   build:
     runs-on: ubuntu-latest
@@ -30,12 +30,12 @@ jobs:
 
     steps:
       - name: Git Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v2.8.0
         with:
           fetch-depth: 1
 
       - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v2
+        uses: actions/setup-node@v2.5.2
         with:
           node-version: ${{ matrix.node-version }}
 
@@ -62,7 +62,7 @@ jobs:
           SQUARE_ACCESS_TOKEN: ${{ secrets.SQUARE_ACCESS_TOKEN }}
 
       - name: Run Coveralls
-        uses: coverallsapp/github-action@master
+        uses: coverallsapp/github-action@v1.2.5
         if: startsWith(matrix.node-version, '14.')
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
